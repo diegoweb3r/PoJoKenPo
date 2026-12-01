@@ -1,10 +1,11 @@
 import { CardBack } from "./CardBack";
+import { CardFront } from "./CardFront";
 
-export function Hand({cardList}){
+export function Hand({cardList, revealCard}){
     return(
             <ul className="hand">
                 {cardList.map((card) => (
-                    <li className="cardItem" key={card.id}> <CardBack/> </li>
+                    <li className="cardItem" key={card.id}> {revealCard ? <CardFront name={card.name} image={card.image} type={card.type} /> : <CardBack />}</li>
                 ))}
             </ul>
     )
