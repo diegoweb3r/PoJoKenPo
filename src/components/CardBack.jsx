@@ -1,6 +1,6 @@
 import { Pokeball } from "./Pokeball";
 
-export function Card(){
+export function CardBack(){
     return(
         <div className="card">
             < Pokeball />
