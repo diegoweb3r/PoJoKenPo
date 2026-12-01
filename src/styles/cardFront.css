@@ -1,0 +1,112 @@
+.card-front {
+  width: var(--card-width);
+  aspect-ratio: var(--card-ratio);
+  border: var(--card-border);
+  border-radius: var(--border-radius);
+  box-shadow: var(--card-shadow);
+  background: lightblue;
+  padding: 0.8rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-front-top {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pokemon-number,
+.pokemon-name {
+  font-family: var(--font-family-silkscreen);
+  font-size: 12px;
+  color: var(--black-color);
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.pokemon-number {
+  align-self: flex-end;
+}
+
+.card-front-img {
+  width: 100%;
+  height: auto;
+  margin: 10px 0;
+  flex-grow: 1;
+}
+
+.card-front-img img {
+  object-fit: contain;
+}
+
+.card-front-bottom {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.pokemon-type {
+  font-family: var(--font-family-silkscreen);
+  font-size: 12px;
+  color: var(--black-color);
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.fire {
+  background-color: var(--fire-type-color);
+}
+
+.water {
+  background-color: var(--water-type-color);
+}
+
+.electric {
+  background-color: var(--electric-type-color);
+}
+
+.grass {
+  background-color: var(--grass-type-color);
+}
+
+.ghost {
+  background-color: var(--ghost-type-color);
+}
+
+.bug {
+  background-color: var(--bug-type-color);
+}
+
+.ice {
+  background-color: var(--ice-type-color);
+}
+
+.normal {
+  background-color: var(--normal-type-color);
+}
+
+.dragon {
+  background-color: var(--dragon-type-color);
+}
+
+.rock {
+  background-color: var(--rock-type-color);
+}
+
+.fighting {
+  background-color: var(--fighting-type-color);
+}
+
+.poison {
+  background-color: var(--poison-type-color);
+}
+
+.ground {
+  background-color: var(--ground-type-color);
+}
+
+.psychic {
+  background-color: var(--psychic-type-color);
+}

@@ -1,5 +1,6 @@
 :root{
     --font-family: 'Press Start 2P', sans-serif;
+    --font-family-silkscreen: 'Silkscreen', sans-serif;
     --header-height: 60px;
     --red-color: #DF2225;
     --yellow-color: #FCCA21;
@@ -11,9 +12,25 @@
     --border-radius: 8px;
     --card-border: 2px solid #000;
     --card-shadow: 2px 2px 0px rgba(0, 0, 0, 1);
-    --card-background: repeating-linear-gradient(45deg, var(--blue-color), var(--blue-color) 10px, var(--dark-blue-color) 10px, var(--dark-blue-color) 20px);
+    --card-striped-background: repeating-linear-gradient(45deg, var(--blue-color), var(--blue-color) 10px, var(--dark-blue-color) 10px, var(--dark-blue-color) 20px);
     --pokeball-background: linear-gradient(180deg, var(--red-color) 50%, var(--white-color) 50%);
     --pokeball-border: 3px solid #000;
+    --card-width: 120px;
+    --card-ratio: 3/4;
+    --grass-type-color: #78C850;
+    --fire-type-color: #F08030;
+    --water-type-color: #6890F0;
+    --electric-type-color: #F8D030;
+    --normal-type-color: #A8A878;
+    --dragon-type-color: #7038F8;
+    --rock-type-color: #B8A038;
+    --ice-type-color: #98D8D8;
+    --ghost-type-color: #705898;
+    --fighting-type-color: #C03028;
+    --bug-type-color: #A8B820;
+    --poison-type-color: #A040A0;
+    --ground-type-color: #E0C068;
+    --psychic-type-color: #F85888;
 }
 
 *{ 
