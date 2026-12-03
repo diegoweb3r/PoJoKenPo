@@ -18,7 +18,7 @@
     background-color:lightblue;
 }
 
-.rival-hand{
+.rival-hand, .player-hand {
     background-color:lightgreen;
     display: flex;
     justify-content: space-evenly;
