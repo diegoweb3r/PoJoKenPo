@@ -1,10 +1,11 @@
 import { useState } from "react"
 import { Hand } from "./Hand"
-import { CardFront } from "./CardFront"
+import { CardFront } from "./CardFront" 
 
 export function GameLayout(){
-    const [selectedCard, setSelectedCard] = useState(null);
-    
+    const [selectedCard, setSelectedCard] = useState(null);     
+    const [rivalSelectedCard, setRivalSelectedCard] = useState(null);
+    console.log("Selected Rival Card:", rivalSelectedCard);
 
     const rivalCards = [
         { id: 1, pokedex: 1, type: "electric", name: "Pikachu", image: "Teste"},
@@ -20,6 +21,15 @@ export function GameLayout(){
 
     function handleCardClick(card){
         setSelectedCard(card);
+        setRivalSelectedCard(drawRivalCard(rivalCards));
+
+    }
+
+    function drawRivalCard(rivalCards){
+        if (!Array.isArray(rivalCards)) return null;
+        if (rivalCards.length === 0) return null;
+        const randomIndex = Math.floor(Math.random() * rivalCards.length);
+        return rivalCards[randomIndex];
     }
 
     return (
@@ -30,6 +40,7 @@ export function GameLayout(){
                 </section>
                 <section className="game-board">
                     <CardFront pokedex={selectedCard?.pokedex} name={selectedCard?.name} image={selectedCard?.image} type={selectedCard?.type} />
+                    <CardFront pokedex={rivalSelectedCard?.pokedex} name={rivalSelectedCard?.name} image={rivalSelectedCard?.image} type={rivalSelectedCard?.type} />
                 </section>
                 <section className="player-hand">
                     <Hand cardList={playerCards} revealCard={true} onCardClick={handleCardClick} />
